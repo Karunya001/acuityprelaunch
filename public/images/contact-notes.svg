@@ -1,0 +1,42 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="620" fill="#e7e7e4"/>
+  <ellipse cx="450" cy="470" rx="360" ry="42" fill="#bababa" opacity="0.45"/>
+  <g filter="url(#shadow)">
+    <path d="M92 184c0-12 10-22 22-22h190c12 0 22 10 22 22v252c0 12-10 22-22 22H114c-12 0-22-10-22-22V184Z" fill="#f4f4f2"/>
+    <path d="M111 232h196v150H111V232Z" fill="#2d2d2d"/>
+    <path d="m111 232 98 74 98-74" stroke="#f4f4f2" stroke-width="14" stroke-linejoin="round"/>
+    <path d="m111 382 77-69m119 69-77-69" stroke="#f4f4f2" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M341 151c0-12 10-22 22-22h196c12 0 22 10 22 22v295c0 12-10 22-22 22H363c-12 0-22-10-22-22V151Z" fill="#f1f1ef"/>
+    <path d="M472 198c-25 4-53 28-66 62-20 52-5 107 44 153 22 20 48 31 73 34 18 2 33-9 38-26l11-35-74-37-24 21c-23-17-36-40-39-69l30-17 7-86Z" fill="#2c2c2c"/>
+    <path d="M490 190h52c10 0 19 8 19 19v48c0 9-7 17-16 19l-48 9-7-95Z" fill="#2c2c2c"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M592 182c0-12 10-22 22-22h190c12 0 22 10 22 22v253c0 12-10 22-22 22H614c-12 0-22-10-22-22V182Z" fill="#f4f4f2"/>
+    <path d="M707 380c-64 0-108-44-108-104 0-65 49-116 113-116 58 0 95 39 95 92 0 47-29 81-66 81-20 0-33-10-35-27-12 17-28 27-47 27-25 0-42-20-42-48 0-43 35-80 75-80 17 0 30 7 37 19l4-15h38l-21 79c-5 19 0 28 12 28 20 0 34-28 34-63 0-44-31-75-84-75-54 0-94 42-94 98 0 51 37 86 89 86 25 0 45-6 64-18l9 18c-21 13-46 18-73 18Zm-38-77c24 0 42-26 42-52 0-14-8-23-21-23-22 0-40 26-40 53 0 14 7 22 19 22Z" fill="#2c2c2c"/>
+  </g>
+  <g filter="url(#pinShadow)">
+    <circle cx="209" cy="136" r="21" fill="#1687ba"/>
+    <circle cx="203" cy="128" r="10" fill="#2bb0e5"/>
+    <path d="M211 151v42" stroke="#0b4b70" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#pinShadow)">
+    <circle cx="462" cy="113" r="21" fill="#1687ba"/>
+    <circle cx="456" cy="105" r="10" fill="#2bb0e5"/>
+    <path d="M464 128v42" stroke="#0b4b70" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#pinShadow)">
+    <circle cx="713" cy="136" r="21" fill="#1687ba"/>
+    <circle cx="707" cy="128" r="10" fill="#2bb0e5"/>
+    <path d="M715 151v42" stroke="#0b4b70" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="62" y="105" width="794" height="401" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="11" flood-color="#727272" flood-opacity="0.45"/>
+    </filter>
+    <filter id="pinShadow" x="171" y="81" width="580" height="123" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="4" flood-color="#4f4f4f" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+</svg>
